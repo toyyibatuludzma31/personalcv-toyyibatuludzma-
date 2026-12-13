@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toyyibatul — Personal Digital CV</title>
+
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="Personal Digital CV — Portofolio interaktif mencakup profil, pendidikan, keahlian, pengalaman, proyek, dan sertifikat." />
+  <meta name="author" content="Toyyibatul Udzma" />
+  <meta name="theme-color" content="#070b18" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Toyyibatul Udzma — Personal Digital CV" />
+  <meta property="og:description" content="Portofolio digital dan CV interaktif." />
+  <meta property="og:image" content="assets/foto.jpeg" />
+  <meta property="og:locale" content="id_ID" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Toyyibatul Udzma — Personal Digital CV" />
+  <meta name="twitter:description" content="Portofolio digital dan CV interaktif." />
+  <meta name="twitter:image" content="assets/foto.jpeg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Playfair Display (Elegan), Plus Jakarta Sans (Tegas 400-800), JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("toyyibatul-cv-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lucide Icons + Data Konten + Logika Interaktif -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="is-splash-active">
+  <!-- Opening Logo Splash Screen -->
+  <div
+    class="splash-screen"
+    id="splash-screen"
+    role="status"
+    aria-live="polite"
+    aria-label="Membuka portofolio Toyyibatul Udzma"
+  >
+    <div class="splash-glow splash-glow-purple" aria-hidden="true"></div>
+    <div class="splash-glow splash-glow-teal" aria-hidden="true"></div>
+    <div class="splash-inner">
+      <div class="splash-logo" aria-hidden="true">
+        <svg class="splash-cubes" viewBox="0 0 120 120" width="112" height="112" fill="none">
+          <defs>
+            <linearGradient id="splashCubeGrad" x1="16" y1="16" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#8b5cf6" />
+              <stop offset="55%" stop-color="#14b8a6" />
+              <stop offset="100%" stop-color="#fb7185" />
+            </linearGradient>
+          </defs>
+          <!-- Orbit Loading Ring -->
+          <circle
+            class="splash-orbit"
+            cx="60"
+            cy="58"
+            r="50"
+            stroke="url(#splashCubeGrad)"
+            stroke-width="1.6"
+            stroke-dasharray="14 10"
+            stroke-linecap="round"
+            opacity="0.45"
+          />
+          <!-- Kubus Kiri Atas -->
+          <g class="splash-cube splash-cube-1">
+            <path d="M41 26 L57 35 L41 44 L25 35 Z" fill="var(--splash-cube-top)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M25 35 L41 44 L41 62 L25 53 Z" fill="var(--splash-cube-left)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M41 44 L57 35 L57 53 L41 62 Z" fill="var(--splash-cube-right)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+          </g>
+          <!-- Kubus Kanan Atas -->
+          <g class="splash-cube splash-cube-2">
+            <path d="M79 26 L95 35 L79 44 L63 35 Z" fill="var(--splash-cube-top)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M63 35 L79 44 L79 62 L63 53 Z" fill="var(--splash-cube-left)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M79 44 L95 35 L95 53 L79 62 Z" fill="var(--splash-cube-right)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+          </g>
+          <!-- Kubus Bawah Tengah -->
+          <g class="splash-cube splash-cube-3">
+            <path d="M60 56 L76 65 L60 74 L44 65 Z" fill="var(--splash-cube-top)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M44 65 L60 74 L60 92 L44 83 Z" fill="var(--splash-cube-left)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M60 74 L76 65 L76 83 L60 92 Z" fill="var(--splash-cube-right)" stroke="url(#splashCubeGrad)" stroke-width="2.4" stroke-linejoin="round" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="splash-brand">
+        <span class="splash-bracket" aria-hidden="true">&lt;</span>
+        <span class="splash-signature" id="splash-name">Toyyibatul Udzma</span>
+        <span class="splash-bracket" aria-hidden="true">/&gt;</span>
+      </div>
+
+      <div class="splash-loader-wrap" aria-hidden="true">
+        <div class="splash-loader">
+          <span class="splash-loader-bar"></span>
+        </div>
+        <p class="splash-status" id="splash-loading-text">Memuat Portofolio</p>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <!-- Navbar Sticky (isi dirender dari data.js) -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand" id="nav-brand" aria-label="Beranda"></a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama"></nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Ubah ke mode terang"
+          aria-pressed="false"
+          title="Ganti tema gelap / terang"
+        >
+          <i data-lucide="sun" class="icon-sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="icon-moon" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <i data-lucide="menu" class="icon-menu" aria-hidden="true"></i>
+          <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Navigasi mobile"></nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO / PERSONAL PROFILE -->
+    <section id="hero" class="hero section">
+      <canvas id="network-canvas" class="network-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-teal" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-coral" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal reveal-left" id="hero-content"></div>
+        <div class="hero-visual reveal reveal-right" id="hero-visual"></div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Gulir ke bagian About Me">
+        <i data-lucide="chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal" id="about-header"></div>
+        <div id="about-content"></div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal" id="education-header"></div>
+        <div class="timeline" id="education-timeline" data-timeline="education"></div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal" id="skills-header"></div>
+        <div id="skills-content"></div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal" id="experience-header"></div>
+        <div class="timeline" id="experience-timeline" data-timeline="experience"></div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal" id="projects-header"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal" id="certificates-header"></div>
+        <div class="certificates-grid" id="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal" id="contact-header"></div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Sederhana -->
+  <footer class="footer">
+    <div class="container footer-inner" id="footer-inner"></div>
+  </footer>
+
+  <!-- Tombol Back-to-Top -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Kembali ke atas halaman"
+    title="Kembali ke atas"
+  >
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Modal Lightbox Foto (Pengalaman & Sertifikat) -->
+  <div
+    class="modal-backdrop"
+    id="photo-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="photo-modal-caption"
+    hidden
+  >
+    <div class="modal-dialog photo-modal-dialog glass-card">
+      <button type="button" class="modal-close" id="photo-modal-close" aria-label="Tutup pratinjau foto">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+
+      <div class="photo-modal-head">
+        <span class="photo-modal-title" id="photo-modal-exp">Dokumentasi</span>
+        <span class="photo-modal-counter" id="photo-modal-counter">1 / 1</span>
+      </div>
+
+      <div class="photo-modal-stage">
+        <button
+          type="button"
+          class="photo-nav-btn photo-nav-prev"
+          id="photo-modal-prev"
+          aria-label="Foto sebelumnya"
+        >
+          <i data-lucide="chevron-left" aria-hidden="true"></i>
+        </button>
+
+        <img id="photo-modal-img" src="" alt="" class="photo-modal-img" />
+
+        <button
+          type="button"
+          class="photo-nav-btn photo-nav-next"
+          id="photo-modal-next"
+          aria-label="Foto berikutnya"
+        >
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <p class="photo-modal-caption" id="photo-modal-caption"></p>
+    </div>
+  </div>
+</body>
+</html>
